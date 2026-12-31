@@ -9,7 +9,7 @@ permissions: {}
 
 jobs:
   check-pr:
-    uses: quotidian-ennui/workflows-olio/.github/workflows/check-pr-with-trigger.yml@c320b9338c82c82ab6edaf6feb89e0a8ed3fa22e # v2.2.12
+    uses: quotidian-ennui/workflows-olio/.github/workflows/check-pr-with-trigger.yml@9ef1b3b33f89429237ff1727027c2cf4cd942026 # v2.3.0
     permissions:
       contents: write
       pull-requests: write
